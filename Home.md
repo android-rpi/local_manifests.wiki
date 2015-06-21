@@ -6,4 +6,5 @@ Check and Query in relevant forums linked below.
 - Odroid C1     :  http://forum.odroid.com/viewforum.php?f=113
 
 AOSP build : https://groups.google.com/forum/#!forum/android-building
+
 AOSP porting : https://groups.google.com/forum/#!forum/android-porting
