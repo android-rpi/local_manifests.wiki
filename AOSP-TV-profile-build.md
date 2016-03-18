@@ -9,4 +9,6 @@ To build the image for Tablet or Phone profile (To enable navigation bar etc),
 Revert back these to frameworks default resources.
 Or refer to AOSP's non-TV build targets under /device folder.
 
+And PRODUCT_CHARACTERISTICS also affects on target profile.
+
 
